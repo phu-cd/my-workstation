@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "builtAt": "2026-12-03T04:59:48Z",
+  "variants": [
+    {
+      "fileName": "MyWorkstation-Agent-0.1.0-win-x64-lite.zip",
+      "sizeBytes": 300610,
+      "sha256": "526e1c37679e0edf969c61db9e05a1db1a5446adb5f8f53ca70356136990c3f1",
+      "id": "lite",
+      "runtime": ".NET 10 Desktop Runtime x64 (framework-dependent)",
+      "url": "/downloads/MyWorkstation-Agent-0.1.0-win-x64-lite.zip",
+      "fitsCloudflareStaticAssets": true
+    },
+    {
+      "fileName": "MyWorkstation-Agent-0.1.0-win-x64-standalone.zip",
+      "sizeBytes": 46090869,
+      "sha256": "1bd1a2196774703fc9f410bdeb5c366b5b7e6d3248b1f71c42edb9fdba70bd28",
+      "id": "standalone",
+      "runtime": "self-contained (kh\u00f4ng c\u1ea7n c\u00e0i .NET)",
+      "url": null,
+      "fitsCloudflareStaticAssets": false
+    }
+  ]
+}

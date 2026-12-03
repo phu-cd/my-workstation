@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "profileId": "profile-office-001",
+  "name": "Workstation Office",
+  "description": "Môi trường làm việc văn phòng",
+  "createdAt": "2026-12-03T10:00:00Z",
+  "updatedAt": "2026-12-03T10:00:00Z",
+  "occupations": ["office"],
+  "tier": "professional",
+  "platform": { "os": "windows", "architecture": ["x64"] },
+  "items": [
+    { "appId": "7zip", "resourceType": "desktop_app", "selected": true, "install": true, "options": {} },
+    { "appId": "figma", "resourceType": "web_service", "selected": true, "install": false, "options": {} }
+  ]
+}

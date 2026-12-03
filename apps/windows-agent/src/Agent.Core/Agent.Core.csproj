@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>MyWorkstation.Agent.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Single source of truth: the same catalog the website uses. Embedded = trusted; never fetched at runtime in M1. -->
+    <EmbeddedResource Include="..\..\..\web\data\software-catalog.json" LogicalName="MyWorkstation.software-catalog.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Agent.Core.Tests" />
+  </ItemGroup>
+</Project>

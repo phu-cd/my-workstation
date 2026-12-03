@@ -1,0 +1,12 @@
+{
+  "name": "my-workstation",
+  "private": true,
+  "scripts": {
+    "test:schema": "pnpm --filter @my-workstation/profile-schema test",
+    "test:web": "pnpm --filter @my-workstation/web test",
+    "build:web": "pnpm --filter @my-workstation/web build",
+    "e2e:web": "pnpm --filter @my-workstation/web e2e",
+    "test:agent": "dotnet test apps/windows-agent/MyWorkstation.Agent.slnx",
+    "test": "pnpm test:schema && pnpm test:web && pnpm test:agent"
+  }
+}

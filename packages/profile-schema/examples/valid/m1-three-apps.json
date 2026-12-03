@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "profileId": "m1-acceptance-3apps",
+  "name": "M1 acceptance — 3 apps",
+  "createdAt": "2026-12-03T10:00:00.123Z",
+  "updatedAt": "2026-12-03T11:30:00+07:00",
+  "platform": { "os": "windows", "architecture": ["x64"] },
+  "items": [
+    { "appId": "7zip", "resourceType": "desktop_app", "selected": true, "install": true, "options": {} },
+    { "appId": "vlc", "resourceType": "desktop_app", "selected": true, "install": true },
+    { "appId": "notepadplusplus", "resourceType": "desktop_app", "selected": true, "install": true, "options": {} }
+  ]
+}

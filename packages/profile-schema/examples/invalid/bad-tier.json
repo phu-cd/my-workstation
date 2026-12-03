@@ -1,0 +1,1 @@
+{ "schemaVersion": "1.0", "profileId": "bad-profile", "name": "Bad", "createdAt": "2026-12-03T10:00:00Z", "updatedAt": "2026-12-03T10:00:00Z", "platform": { "os": "windows", "architecture": ["x64"] }, "tier": "ultra", "items": [] }

@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+artifacts/
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+.DS_Store
+reports/

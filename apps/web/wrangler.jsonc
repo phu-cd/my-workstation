@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers — static assets only (no Worker script needed).
+  // Build first: pnpm --filter @my-workstation/web build   (outputs ./out)
+  // Deploy:      cd apps/web && npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-workstation",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

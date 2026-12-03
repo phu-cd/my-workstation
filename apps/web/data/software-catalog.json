@@ -1,0 +1,3515 @@
+{
+  "catalogVersion": "2026.12.03",
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "apps": [
+    {
+      "appId": "7zip",
+      "name": "7-Zip",
+      "publisher": "Igor Pavlov",
+      "description": "Công cụ nén và giải nén tệp (7z, zip, rar…).",
+      "resourceType": "desktop_app",
+      "category": [
+        "file_management",
+        "utility"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU LGPL (+ unRAR restriction)",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "7zip.7zip",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://www.7-zip.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "vlc",
+      "name": "VLC media player",
+      "publisher": "VideoLAN",
+      "description": "Trình phát đa phương tiện mã nguồn mở.",
+      "resourceType": "desktop_app",
+      "category": [
+        "media"
+      ],
+      "occupations": [
+        "office",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v2",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "VideoLAN.VLC",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://www.videolan.org/vlc/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "notepadplusplus",
+      "name": "Notepad++",
+      "publisher": "Don Ho",
+      "description": "Trình soạn thảo văn bản/mã nguồn nhẹ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "productivity",
+        "development"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "Notepad++.Notepad++",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://notepad-plus-plus.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "vscode",
+      "name": "Visual Studio Code",
+      "publisher": "Microsoft",
+      "description": "Trình soạn thảo mã nguồn đa ngôn ngữ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it",
+        "design"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Microsoft Software License (bản build); mã nguồn MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "Microsoft.VisualStudioCode",
+        "requiresAdmin": false,
+        "scope": "user",
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://code.visualstudio.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "git",
+      "name": "Git",
+      "publisher": "Git SCM",
+      "description": "Hệ thống quản lý phiên bản phân tán.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v2",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "Git.Git",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://git-scm.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "sharex",
+      "name": "ShareX",
+      "publisher": "ShareX Team",
+      "description": "Chụp/quay màn hình và chia sẻ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "productivity",
+        "utility"
+      ],
+      "occupations": [
+        "office",
+        "design"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "ShareX.ShareX",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://getsharex.com/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "everything",
+      "name": "Everything",
+      "publisher": "voidtools",
+      "description": "Tìm kiếm tệp tức thì theo tên.",
+      "resourceType": "desktop_app",
+      "category": [
+        "file_management",
+        "utility"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Freeware (voidtools)",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "voidtools.Everything",
+        "requiresAdmin": true,
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://www.voidtools.com/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "powertoys",
+      "name": "PowerToys",
+      "publisher": "Microsoft",
+      "description": "Bộ tiện ích tăng năng suất cho Windows.",
+      "resourceType": "system_utility",
+      "category": [
+        "utility",
+        "system"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": true,
+        "method": "winget",
+        "packageId": "Microsoft.PowerToys",
+        "requiresAdmin": false,
+        "scope": "user",
+        "testStatus": "pending_clean_windows_test"
+      },
+      "links": {
+        "officialWebsite": "https://learn.microsoft.com/windows/powertoys/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists); quyền cài cần xác minh trên Windows sạch"
+      }
+    },
+    {
+      "appId": "libreoffice",
+      "name": "LibreOffice",
+      "publisher": "The Document Foundation",
+      "description": "Bộ ứng dụng văn phòng mã nguồn mở.",
+      "resourceType": "desktop_app",
+      "category": [
+        "office"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MPL 2.0",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "TheDocumentFoundation.LibreOffice",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.libreoffice.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "microsoft-365",
+      "name": "Microsoft 365",
+      "publisher": "Microsoft",
+      "description": "Word, Excel, PowerPoint, Outlook… (thuê bao).",
+      "resourceType": "desktop_app",
+      "category": [
+        "office"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "paid",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Cần thuê bao Microsoft 365. Kiểm tra giá tại nhà phát hành."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.Office",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.microsoft.com/microsoft-365"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      },
+      "alternatives": [
+        "libreoffice",
+        "wps-office"
+      ]
+    },
+    {
+      "appId": "wps-office",
+      "name": "WPS Office",
+      "publisher": "Kingsoft",
+      "description": "Bộ văn phòng tương thích định dạng Microsoft Office.",
+      "resourceType": "desktop_app",
+      "category": [
+        "office"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Bản miễn phí có quảng cáo; tính năng nâng cao trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Kingsoft.WPSOffice",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.wps.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "adobe-acrobat-reader",
+      "name": "Adobe Acrobat Reader",
+      "publisher": "Adobe",
+      "description": "Đọc, ký và chú thích PDF.",
+      "resourceType": "desktop_app",
+      "category": [
+        "office",
+        "pdf"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Reader miễn phí; Acrobat Pro trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Adobe.Acrobat.Reader.64-bit",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/acrobat/pdf-reader.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "foxit-pdf-reader",
+      "name": "Foxit PDF Reader",
+      "publisher": "Foxit",
+      "description": "Trình đọc PDF nhẹ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "office",
+        "pdf"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Foxit.FoxitReader",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.foxit.com/pdf-reader/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "sumatrapdf",
+      "name": "SumatraPDF",
+      "publisher": "Krzysztof Kowalczyk",
+      "description": "Trình đọc PDF/ePub siêu nhẹ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "office",
+        "pdf"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "SumatraPDF.SumatraPDF",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.sumatrapdfreader.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "obsidian",
+      "name": "Obsidian",
+      "publisher": "Dynalist Inc.",
+      "description": "Ghi chú Markdown cục bộ.",
+      "resourceType": "desktop_app",
+      "category": [
+        "productivity"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Miễn phí cá nhân; Sync/Publish trả phí."
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Obsidian.Obsidian",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://obsidian.md/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "notion",
+      "name": "Notion",
+      "publisher": "Notion Labs",
+      "description": "Không gian làm việc ghi chú, wiki, dự án.",
+      "resourceType": "desktop_app",
+      "category": [
+        "productivity"
+      ],
+      "occupations": [
+        "office",
+        "design"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Notion.Notion",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.notion.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "unikey",
+      "name": "UniKey",
+      "publisher": "Phạm Kim Long",
+      "description": "Bộ gõ tiếng Việt.",
+      "resourceType": "desktop_app",
+      "category": [
+        "utility",
+        "language"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.unikey.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website (chưa có package WinGet chính thức được xác minh)"
+      }
+    },
+    {
+      "appId": "ditto",
+      "name": "Ditto",
+      "publisher": "Ditto",
+      "description": "Quản lý lịch sử clipboard.",
+      "resourceType": "desktop_app",
+      "category": [
+        "utility"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Ditto.Ditto",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://ditto-cp.sourceforge.io/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "google-drive",
+      "name": "Google Drive for desktop",
+      "publisher": "Google",
+      "description": "Đồng bộ Google Drive với máy tính.",
+      "resourceType": "desktop_app",
+      "category": [
+        "cloud_storage"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "15 GB miễn phí; dung lượng thêm trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Google.GoogleDrive",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.google.com/drive/download/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "onedrive",
+      "name": "OneDrive",
+      "publisher": "Microsoft",
+      "description": "Lưu trữ đám mây của Microsoft.",
+      "resourceType": "desktop_app",
+      "category": [
+        "cloud_storage"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.OneDrive",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.microsoft.com/microsoft-365/onedrive/download"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "zalo",
+      "name": "Zalo PC",
+      "publisher": "VNG",
+      "description": "Nhắn tin và gọi điện phổ biến tại Việt Nam.",
+      "resourceType": "desktop_app",
+      "category": [
+        "communication"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "VNGCorp.Zalo",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://zalo.me/pc"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "telegram",
+      "name": "Telegram Desktop",
+      "publisher": "Telegram",
+      "description": "Ứng dụng nhắn tin.",
+      "resourceType": "desktop_app",
+      "category": [
+        "communication"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Ứng dụng miễn phí; Telegram Premium trả phí."
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Telegram.TelegramDesktop",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://desktop.telegram.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "zoom",
+      "name": "Zoom Workplace",
+      "publisher": "Zoom",
+      "description": "Họp trực tuyến.",
+      "resourceType": "desktop_app",
+      "category": [
+        "communication"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Gói miễn phí giới hạn thời lượng họp."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Zoom.Zoom",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://zoom.us/download"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "publisher": "Microsoft",
+      "description": "Họp, chat và cộng tác.",
+      "resourceType": "desktop_app",
+      "category": [
+        "communication"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.Teams",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.microsoft.com/microsoft-teams/download-app"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "figma",
+      "name": "Figma",
+      "publisher": "Figma",
+      "description": "Thiết kế giao diện cộng tác (bản desktop).",
+      "resourceType": "desktop_app",
+      "category": [
+        "design"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Figma.Figma",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.figma.com/downloads/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "canva",
+      "name": "Canva",
+      "publisher": "Canva",
+      "description": "Thiết kế đồ họa nhanh.",
+      "resourceType": "desktop_app",
+      "category": [
+        "design"
+      ],
+      "occupations": [
+        "design",
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Canva Pro trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Canva.Canva",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.canva.com/download/windows/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "gimp",
+      "name": "GIMP",
+      "publisher": "The GIMP Team",
+      "description": "Chỉnh sửa ảnh raster mã nguồn mở.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics",
+        "design"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "GIMP.GIMP.3",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.gimp.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "krita",
+      "name": "Krita",
+      "publisher": "KDE",
+      "description": "Vẽ kỹ thuật số và minh họa.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics",
+        "design"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "KDE.Krita",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://krita.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "inkscape",
+      "name": "Inkscape",
+      "publisher": "Inkscape Project",
+      "description": "Thiết kế đồ họa vector.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics",
+        "design"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Inkscape.Inkscape",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://inkscape.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "blender",
+      "name": "Blender",
+      "publisher": "Blender Foundation",
+      "description": "Dựng hình 3D, animation, render.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics",
+        "3d"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "BlenderFoundation.Blender",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.blender.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "paint-net",
+      "name": "Paint.NET",
+      "publisher": "dotPDN",
+      "description": "Chỉnh sửa ảnh đơn giản cho Windows.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics"
+      ],
+      "occupations": [
+        "design",
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Freeware",
+        "notes": "Bản Microsoft Store trả phí (ủng hộ tác giả)."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "dotPDN.PaintDotNet",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.getpaint.net/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "photoshop",
+      "name": "Adobe Photoshop",
+      "publisher": "Adobe",
+      "description": "Chỉnh sửa ảnh chuyên nghiệp.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics"
+      ],
+      "occupations": [
+        "graphics",
+        "design"
+      ],
+      "license": {
+        "type": "paid",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Thuê bao Adobe Creative Cloud. Kiểm tra giá tại nhà phát hành."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/products/photoshop.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      },
+      "alternatives": [
+        "gimp",
+        "krita"
+      ]
+    },
+    {
+      "appId": "illustrator",
+      "name": "Adobe Illustrator",
+      "publisher": "Adobe",
+      "description": "Thiết kế vector chuyên nghiệp.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics"
+      ],
+      "occupations": [
+        "graphics",
+        "design"
+      ],
+      "license": {
+        "type": "paid",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Thuê bao Adobe Creative Cloud."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/products/illustrator.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      },
+      "alternatives": [
+        "inkscape"
+      ]
+    },
+    {
+      "appId": "lightroom",
+      "name": "Adobe Lightroom",
+      "publisher": "Adobe",
+      "description": "Quản lý và hậu kỳ ảnh.",
+      "resourceType": "desktop_app",
+      "category": [
+        "graphics"
+      ],
+      "occupations": [
+        "graphics"
+      ],
+      "license": {
+        "type": "paid",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Thuê bao Adobe Creative Cloud."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/products/photoshop-lightroom.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "premiere-pro",
+      "name": "Adobe Premiere Pro",
+      "publisher": "Adobe",
+      "description": "Dựng video chuyên nghiệp.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video"
+      ],
+      "occupations": [
+        "graphics"
+      ],
+      "license": {
+        "type": "paid",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Thuê bao Adobe Creative Cloud."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/products/premiere.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      },
+      "alternatives": [
+        "davinci-resolve"
+      ]
+    },
+    {
+      "appId": "after-effects",
+      "name": "Adobe After Effects",
+      "publisher": "Adobe",
+      "description": "Hiệu ứng hình ảnh và motion graphics.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video"
+      ],
+      "occupations": [
+        "graphics"
+      ],
+      "license": {
+        "type": "trial",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Có bản dùng thử; sau đó cần thuê bao."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.adobe.com/products/aftereffects.html"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "publisher": "Blackmagic Design",
+      "description": "Dựng phim, chỉnh màu, VFX.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video"
+      ],
+      "occupations": [
+        "graphics"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "one_time",
+        "notes": "Bản miễn phí; DaVinci Resolve Studio trả phí một lần."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website (không có package WinGet chính thức)"
+      }
+    },
+    {
+      "appId": "audacity",
+      "name": "Audacity",
+      "publisher": "Audacity Team",
+      "description": "Ghi âm và chỉnh sửa âm thanh.",
+      "resourceType": "desktop_app",
+      "category": [
+        "audio"
+      ],
+      "occupations": [
+        "graphics",
+        "office"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Audacity.Audacity",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.audacityteam.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "obs-studio",
+      "name": "OBS Studio",
+      "publisher": "OBS Project",
+      "description": "Quay màn hình và livestream.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video"
+      ],
+      "occupations": [
+        "graphics",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v2",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "OBSProject.OBSStudio",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://obsproject.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "handbrake",
+      "name": "HandBrake",
+      "publisher": "HandBrake Team",
+      "description": "Chuyển đổi định dạng video.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video"
+      ],
+      "occupations": [
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v2",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "HandBrake.HandBrake",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://handbrake.fr/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "ffmpeg",
+      "name": "FFmpeg",
+      "publisher": "FFmpeg (build: Gyan)",
+      "description": "Bộ công cụ dòng lệnh xử lý audio/video.",
+      "resourceType": "desktop_app",
+      "category": [
+        "video",
+        "development"
+      ],
+      "occupations": [
+        "graphics",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU LGPL/GPL",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Gyan.FFmpeg",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://ffmpeg.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "visual-studio-community",
+      "name": "Visual Studio Community 2022",
+      "publisher": "Microsoft",
+      "description": "IDE đầy đủ cho .NET/C++.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Miễn phí cho cá nhân/nhóm nhỏ theo điều khoản; Professional/Enterprise trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.VisualStudio.2022.Community",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://visualstudio.microsoft.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "github-desktop",
+      "name": "GitHub Desktop",
+      "publisher": "GitHub",
+      "description": "Giao diện đồ họa cho Git/GitHub.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "GitHub.GitHubDesktop",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://desktop.github.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "nodejs-lts",
+      "name": "Node.js LTS",
+      "publisher": "OpenJS Foundation",
+      "description": "Môi trường chạy JavaScript.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "OpenJS.NodeJS.LTS",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://nodejs.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "python",
+      "name": "Python 3.13",
+      "publisher": "Python Software Foundation",
+      "description": "Ngôn ngữ lập trình Python.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "PSF License",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Python.Python.3.13",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.python.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "docker-desktop",
+      "name": "Docker Desktop",
+      "publisher": "Docker",
+      "description": "Chạy container trên máy tính.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Miễn phí cho cá nhân/doanh nghiệp nhỏ; doanh nghiệp lớn cần thuê bao."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Docker.DockerDesktop",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.docker.com/products/docker-desktop/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "postman",
+      "name": "Postman",
+      "publisher": "Postman",
+      "description": "Kiểm thử API.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "freemium",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Postman.Postman",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.postman.com/downloads/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "dbeaver",
+      "name": "DBeaver Community",
+      "publisher": "DBeaver Corp",
+      "description": "Công cụ quản lý cơ sở dữ liệu.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "Apache 2.0",
+        "notes": "Bản PRO trả phí."
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "DBeaver.DBeaver.Community",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://dbeaver.io/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "windows-terminal",
+      "name": "Windows Terminal",
+      "publisher": "Microsoft",
+      "description": "Terminal hiện đại cho Windows.",
+      "resourceType": "system_utility",
+      "category": [
+        "development",
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.WindowsTerminal",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://github.com/microsoft/terminal"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "powershell",
+      "name": "PowerShell 7",
+      "publisher": "Microsoft",
+      "description": "Shell và ngôn ngữ kịch bản đa nền tảng.",
+      "resourceType": "system_utility",
+      "category": [
+        "development",
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Microsoft.PowerShell",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://github.com/PowerShell/PowerShell"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "putty",
+      "name": "PuTTY",
+      "publisher": "Simon Tatham",
+      "description": "Client SSH/Telnet.",
+      "resourceType": "desktop_app",
+      "category": [
+        "network"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "PuTTY.PuTTY",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.chiark.greenend.org.uk/~sgtatham/putty/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "winscp",
+      "name": "WinSCP",
+      "publisher": "Martin Přikryl",
+      "description": "Truyền tệp SFTP/FTP/SCP.",
+      "resourceType": "desktop_app",
+      "category": [
+        "network",
+        "file_management"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "WinSCP.WinSCP",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://winscp.net/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "filezilla",
+      "name": "FileZilla Client",
+      "publisher": "Tim Kosse",
+      "description": "Client FTP/SFTP.",
+      "resourceType": "desktop_app",
+      "category": [
+        "network",
+        "file_management"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v2",
+        "notes": "Bản Pro trả phí."
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "official_installer"
+      },
+      "links": {
+        "officialWebsite": "https://filezilla-project.org/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website (không có package WinGet chính thức được xác minh)"
+      }
+    },
+    {
+      "appId": "unity-hub",
+      "name": "Unity Hub",
+      "publisher": "Unity Technologies",
+      "description": "Quản lý phiên bản Unity Editor.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development",
+        "game"
+      ],
+      "occupations": [
+        "it",
+        "graphics"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "costModel": "subscription",
+        "notes": "Unity Personal miễn phí theo điều kiện doanh thu."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Unity.UnityHub",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://unity.com/download"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "godot",
+      "name": "Godot Engine",
+      "publisher": "Godot Foundation",
+      "description": "Game engine mã nguồn mở.",
+      "resourceType": "desktop_app",
+      "category": [
+        "development",
+        "game"
+      ],
+      "occupations": [
+        "it",
+        "graphics"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "GodotEngine.GodotEngine",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://godotengine.org/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "hwinfo",
+      "name": "HWiNFO",
+      "publisher": "REALiX",
+      "description": "Thông tin và giám sát phần cứng.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Miễn phí cá nhân; bản Pro trả phí."
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "REALiX.HWiNFO",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.hwinfo.com/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "cpu-z",
+      "name": "CPU-Z",
+      "publisher": "CPUID",
+      "description": "Thông tin CPU, mainboard, RAM.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Freeware",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "CPUID.CPU-Z",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.cpuid.com/softwares/cpu-z.html"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "gpu-z",
+      "name": "GPU-Z",
+      "publisher": "TechPowerUp",
+      "description": "Thông tin card đồ họa.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Freeware",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "TechPowerUp.GPU-Z",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.techpowerup.com/gpuz/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "crystaldiskinfo",
+      "name": "CrystalDiskInfo",
+      "publisher": "Crystal Dew World",
+      "description": "Kiểm tra sức khỏe ổ cứng.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "CrystalDewWorld.CrystalDiskInfo",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://crystalmark.info/en/software/crystaldiskinfo/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "rufus",
+      "name": "Rufus",
+      "publisher": "Pete Batard",
+      "description": "Tạo USB khởi động.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Rufus.Rufus",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://rufus.ie/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "ventoy",
+      "name": "Ventoy",
+      "publisher": "Ventoy",
+      "description": "USB khởi động nhiều ISO.",
+      "resourceType": "system_utility",
+      "category": [
+        "system"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "GNU GPL v3",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Ventoy.Ventoy",
+        "requiresAdmin": false
+      },
+      "links": {
+        "officialWebsite": "https://www.ventoy.net/"
+      },
+      "capabilities": {
+        "portable": true,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "tailscale",
+      "name": "Tailscale",
+      "publisher": "Tailscale Inc.",
+      "description": "Mạng riêng ảo dựa trên WireGuard.",
+      "resourceType": "desktop_app",
+      "category": [
+        "network",
+        "security"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "BSD-3 (client) / Proprietary (dịch vụ)",
+        "costModel": "freemium",
+        "notes": "Gói cá nhân miễn phí."
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Tailscale.Tailscale",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://tailscale.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": true,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "wireguard",
+      "name": "WireGuard",
+      "publisher": "WireGuard LLC",
+      "description": "VPN hiện đại, nhanh.",
+      "resourceType": "desktop_app",
+      "category": [
+        "network",
+        "security"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT / GPL v2",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "WireGuard.WireGuard",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.wireguard.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "google-chrome",
+      "name": "Google Chrome",
+      "publisher": "Google",
+      "description": "Trình duyệt web.",
+      "resourceType": "desktop_app",
+      "category": [
+        "browser"
+      ],
+      "occupations": [
+        "office",
+        "design",
+        "graphics",
+        "it"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Google.Chrome",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.google.com/chrome/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "firefox",
+      "name": "Mozilla Firefox",
+      "publisher": "Mozilla",
+      "description": "Trình duyệt web mã nguồn mở.",
+      "resourceType": "desktop_app",
+      "category": [
+        "browser"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MPL 2.0",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "winget",
+        "packageId": "Mozilla.Firefox",
+        "requiresAdmin": true
+      },
+      "links": {
+        "officialWebsite": "https://www.mozilla.org/firefox/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "winget-pkgs (package id exists)"
+      }
+    },
+    {
+      "appId": "photopea",
+      "name": "Photopea",
+      "publisher": "Photopea",
+      "description": "Trình chỉnh ảnh chạy trên trình duyệt.",
+      "resourceType": "web_service",
+      "category": [
+        "graphics"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Miễn phí có quảng cáo; Premium trả phí."
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://www.photopea.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "behance",
+      "name": "Behance",
+      "publisher": "Adobe",
+      "description": "Mạng xã hội portfolio sáng tạo.",
+      "resourceType": "web_service",
+      "category": [
+        "inspiration"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://www.behance.net/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "dribbble",
+      "name": "Dribbble",
+      "publisher": "Dribbble",
+      "description": "Cảm hứng thiết kế UI/UX.",
+      "resourceType": "web_service",
+      "category": [
+        "inspiration"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://dribbble.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "pinterest",
+      "name": "Pinterest",
+      "publisher": "Pinterest",
+      "description": "Moodboard và cảm hứng hình ảnh.",
+      "resourceType": "web_service",
+      "category": [
+        "inspiration"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://www.pinterest.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "unsplash",
+      "name": "Unsplash",
+      "publisher": "Unsplash",
+      "description": "Ảnh stock miễn phí.",
+      "resourceType": "web_service",
+      "category": [
+        "assets"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Unsplash License",
+        "notes": "Unsplash+ trả phí."
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://unsplash.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "pexels",
+      "name": "Pexels",
+      "publisher": "Pexels",
+      "description": "Ảnh và video stock miễn phí.",
+      "resourceType": "web_service",
+      "category": [
+        "assets"
+      ],
+      "occupations": [
+        "design",
+        "graphics"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Pexels License",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://www.pexels.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "google-fonts",
+      "name": "Google Fonts",
+      "publisher": "Google",
+      "description": "Thư viện phông chữ mở.",
+      "resourceType": "web_service",
+      "category": [
+        "assets"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "OFL / Apache 2.0 (tùy phông)",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://fonts.google.com/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "coolors",
+      "name": "Coolors",
+      "publisher": "Coolors",
+      "description": "Tạo bảng màu.",
+      "resourceType": "web_service",
+      "category": [
+        "design"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "web"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "bookmark"
+      },
+      "links": {
+        "officialWebsite": "https://coolors.co/"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "official website"
+      }
+    },
+    {
+      "appId": "ext-bitwarden",
+      "name": "Bitwarden (extension)",
+      "publisher": "Bitwarden",
+      "description": "Trình quản lý mật khẩu.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "security"
+      ],
+      "occupations": [
+        "office",
+        "it"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "GPL v3 / Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://bitwarden.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/nngceckbapebfimnlniiiahkandclblb"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-google-translate",
+      "name": "Google Translate",
+      "publisher": "Google",
+      "description": "Dịch nhanh trên trang web.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "language"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://translate.google.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-deepl",
+      "name": "DeepL",
+      "publisher": "DeepL SE",
+      "description": "Dịch và viết bằng AI.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "language"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://www.deepl.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/cofdbpoegempjloogbagkncekinflcnj"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-dark-reader",
+      "name": "Dark Reader",
+      "publisher": "Dark Reader Ltd",
+      "description": "Chế độ tối cho mọi trang web.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "productivity"
+      ],
+      "occupations": [
+        "office",
+        "it",
+        "design"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://darkreader.org/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/eimadpbcbfnmbkopoojfekhnkhdbieeh"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-languagetool",
+      "name": "LanguageTool",
+      "publisher": "LanguageTooler GmbH",
+      "description": "Kiểm tra ngữ pháp.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "language"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://languagetool.org/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/oldceeleldhonbafppcapldpdifcinji"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-gofullpage",
+      "name": "GoFullPage",
+      "publisher": "Full Page LLC",
+      "description": "Chụp toàn trang web.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "productivity"
+      ],
+      "occupations": [
+        "design",
+        "office"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://gofullpage.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/fdpohaocaechififmbbbbbknoalclacl"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-onetab",
+      "name": "OneTab",
+      "publisher": "OneTab",
+      "description": "Gom tab để tiết kiệm bộ nhớ.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "productivity"
+      ],
+      "occupations": [
+        "office"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://www.one-tab.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/chphlpgkkbolifaimnlloiipkdnihall"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-react-devtools",
+      "name": "React Developer Tools",
+      "publisher": "Meta",
+      "description": "Gỡ lỗi ứng dụng React.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://react.dev/learn/react-developer-tools",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-vue-devtools",
+      "name": "Vue.js devtools",
+      "publisher": "Vue.js",
+      "description": "Gỡ lỗi ứng dụng Vue.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it"
+      ],
+      "license": {
+        "type": "open_source",
+        "licenseName": "MIT",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://devtools.vuejs.org/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/nhdogjmejiglipccpnnnanhbledajbpd"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-wappalyzer",
+      "name": "Wappalyzer",
+      "publisher": "Wappalyzer",
+      "description": "Nhận diện công nghệ của website.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "development"
+      ],
+      "occupations": [
+        "it",
+        "design"
+      ],
+      "license": {
+        "type": "freemium",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://www.wappalyzer.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/gppongmhjkpfnbhagpmjfkannfbllamg"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-whatfont",
+      "name": "WhatFont",
+      "publisher": "Chengyin Liu",
+      "description": "Nhận diện phông chữ trên trang.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "design"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://chengyinliu.com/whatfont.html",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/jabopobgcpjmedljpbcaablpmlmfcogm"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    },
+    {
+      "appId": "ext-colorzilla",
+      "name": "ColorZilla",
+      "publisher": "ColorZilla",
+      "description": "Lấy mã màu trên trang.",
+      "resourceType": "chrome_extension",
+      "category": [
+        "design"
+      ],
+      "occupations": [
+        "design"
+      ],
+      "license": {
+        "type": "free",
+        "licenseName": "Proprietary",
+        "notes": "Kiểm tra điều khoản tại nhà phát hành"
+      },
+      "platforms": [
+        "chrome"
+      ],
+      "install": {
+        "supportedByAgent": false,
+        "method": "chrome_web_store"
+      },
+      "links": {
+        "officialWebsite": "https://www.colorzilla.com/",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/bhlhnicpbhignbdhedgjhgdocnmhomnp"
+      },
+      "capabilities": {
+        "portable": false,
+        "backupConfig": false,
+        "restoreConfig": false
+      },
+      "requiresAccount": false,
+      "metadata": {
+        "verifiedAt": "2026-12-03",
+        "verificationSource": "Chrome Web Store"
+      }
+    }
+  ]
+}

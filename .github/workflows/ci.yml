@@ -1,0 +1,83 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  web-and-schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 12.25.1 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '10.0.x' }
+      - run: pnpm install --frozen-lockfile
+      - name: Schema + fixtures + catalog
+        run: pnpm test:schema
+      - name: Web unit tests (also regenerates web-export-compat fixture)
+        run: pnpm test:web
+      - name: Fixture must be committed unchanged
+        run: git diff --exit-code packages/profile-schema/examples
+      - name: Typecheck + static build
+        run: pnpm --filter @my-workstation/web lint && pnpm build:web
+      - name: Build Agent CLI (used by e2e to validate browser exports)
+        run: dotnet build apps/windows-agent/src/Agent.Cli
+      - run: pnpm --filter @my-workstation/web exec playwright install --with-deps chromium
+      - name: E2E against the static build
+        run: pnpm e2e:web
+      - name: Cloudflare config dry run
+        run: pnpm --filter @my-workstation/web exec wrangler deploy --dry-run
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: playwright-report, path: apps/web/playwright-report }
+
+  agent-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '10.0.x' }
+      - name: Unit tests (core logic, mocked winget)
+        run: dotnet test apps/windows-agent/MyWorkstation.Agent.slnx
+      - name: Cross-compile WinForms app
+        run: dotnet build apps/windows-agent/src/Agent.App -c Release
+
+  agent-windows:
+    # Real Windows build + publish. The smoke job below performs REAL installs on a GitHub-hosted runner.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '10.0.x' }
+      - run: dotnet test apps/windows-agent/MyWorkstation.Agent.slnx
+      - name: Publish win-x64
+        shell: bash
+        run: bash scripts/publish-agent.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: agent-win-x64, path: artifacts/agent/*.zip }
+
+  agent-windows-smoke:
+    # Not a substitute for M1-A15 (clean Windows 10/11 VM), but exercises real winget installs end-to-end.
+    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+    needs: agent-windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '10.0.x' }
+      - name: winget available?
+        run: winget --version
+        continue-on-error: true
+      - name: Plan + install the M1 three-app profile
+        run: |
+          dotnet run --project apps/windows-agent/src/Agent.Cli -- plan packages/profile-schema/examples/valid/m1-three-apps.json
+          dotnet run --project apps/windows-agent/src/Agent.Cli -- run packages/profile-schema/examples/valid/m1-three-apps.json --yes --accept-package-agreements
+      - name: Second run must skip everything (already installed)
+        run: dotnet run --project apps/windows-agent/src/Agent.Cli -- plan packages/profile-schema/examples/valid/m1-three-apps.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: agent-smoke-logs, path: ~/AppData/Local/MyWorkstation/runs }
