@@ -1,6 +1,6 @@
 # Adding an app to the catalog
 
-1. Add an entry to `apps/web/data/software-catalog.json` (see `packages/profile-schema/catalog.schema.json`).
+1. Add an entry in `scripts/generate-catalog.mjs` and regenerate `apps/web/data/software-catalog.json` (`node scripts/generate-catalog.mjs apps/web/data/software-catalog.json`; shape: `packages/profile-schema/catalog.schema.json`).
    * `appId`: lowercase, stable forever (never rename; deprecate with `metadata.status: "deprecated"`).
    * `license.type`: `free | open_source | freemium | paid | trial` — do not guess; check the publisher.
    * Never put prices; use `license.notes` ("Kiểm tra tại nhà phát hành").

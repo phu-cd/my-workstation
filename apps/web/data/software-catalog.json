@@ -43,7 +43,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -87,7 +87,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -130,7 +130,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -175,7 +175,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -204,7 +204,8 @@
         "supportedByAgent": true,
         "method": "winget",
         "packageId": "Git.Git",
-        "requiresAdmin": true,
+        "requiresAdmin": false,
+        "scope": "user",
         "testStatus": "pending_clean_windows_test"
       },
       "links": {
@@ -218,7 +219,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -247,7 +248,8 @@
         "supportedByAgent": true,
         "method": "winget",
         "packageId": "ShareX.ShareX",
-        "requiresAdmin": true,
+        "requiresAdmin": false,
+        "scope": "user",
         "testStatus": "pending_clean_windows_test"
       },
       "links": {
@@ -261,7 +263,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -304,7 +306,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs manifest: id, scope và elevation đã kiểm tra"
       }
     },
     {
@@ -348,7 +350,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists); quyền cài cần xác minh trên Windows sạch"
+        "verificationSource": "winget-pkgs manifest: có bản cài scope user; cần xác minh trên Windows sạch"
       }
     },
     {
@@ -390,7 +392,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -431,7 +433,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       },
       "alternatives": [
         "libreoffice",
@@ -476,7 +478,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -517,7 +519,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -558,7 +560,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -599,7 +601,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -643,7 +645,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -685,7 +687,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -765,7 +767,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -806,7 +808,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -847,7 +849,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -887,7 +889,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -930,7 +932,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -971,7 +973,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1012,7 +1014,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1053,7 +1055,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1095,7 +1097,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1139,7 +1141,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1183,7 +1185,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1227,7 +1229,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1271,7 +1273,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1312,7 +1314,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1601,7 +1603,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1644,7 +1646,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1686,7 +1688,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1730,7 +1732,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1770,7 +1772,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1810,7 +1812,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1852,7 +1854,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1894,7 +1896,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1935,7 +1937,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -1976,7 +1978,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2018,7 +2020,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2059,7 +2061,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2102,7 +2104,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2142,7 +2144,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2183,7 +2185,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2267,7 +2269,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2311,7 +2313,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2351,7 +2353,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2391,7 +2393,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2431,7 +2433,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2471,7 +2473,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2511,7 +2513,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2551,7 +2553,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2595,7 +2597,7 @@
       "requiresAccount": true,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2638,7 +2640,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2683,7 +2685,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
@@ -2726,7 +2728,7 @@
       "requiresAccount": false,
       "metadata": {
         "verifiedAt": "2026-12-03",
-        "verificationSource": "winget-pkgs (package id exists)"
+        "verificationSource": "winget-pkgs (package id tồn tại; scope/quyền chưa kiểm tra)"
       }
     },
     {
