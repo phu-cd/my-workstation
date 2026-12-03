@@ -40,3 +40,10 @@ mw-agent plan profile.json
 mw-agent run profile.json --yes --accept-package-agreements
 mw-agent resume --yes
 ```
+
+## Live deployment
+https://my-workstation.phuc97222.workers.dev — Worker `my-workstation` (static assets) on the owner's Cloudflare account, deployed 2026-12-03
+through the Cloudflare MCP connector (assets-upload-session → assets/upload → script PUT with `assets.jwt` + `_headers` config → workers.dev enabled),
+without API tokens. Only the lite Agent zip (0.3 MB) is served; the 44 MB standalone zip is not deployed.
+Normal redeploy with your own login: `cd apps/web && npx wrangler deploy`.
+`scripts/cf-assets-manifest.mjs` is the helper used to hash assets (BLAKE3 of base64+ext, first 32 hex) for the connector-based upload.
