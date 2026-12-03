@@ -47,3 +47,6 @@ through the Cloudflare MCP connector (assets-upload-session → assets/upload �
 without API tokens. Only the lite Agent zip (0.3 MB) is served; the 44 MB standalone zip is not deployed.
 Normal redeploy with your own login: `cd apps/web && npx wrangler deploy`.
 `scripts/cf-assets-manifest.mjs` is the helper used to hash assets (BLAKE3 of base64+ext, first 32 hex) for the connector-based upload.
+
+## Cảnh báo tồn đọng
+Xem [docs/WARNINGS.md](docs/WARNINGS.md).
