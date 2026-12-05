@@ -1,12 +1,12 @@
 # WARNINGS — Các điểm còn vướng sau Milestone 1
 
-Cập nhật: 2026-12-03. Các milestone sau phải xử lý hoặc xác nhận lại từng mục dưới đây.
+Cập nhật: 2026-12-05. Các milestone sau phải xử lý hoặc xác nhận lại từng mục dưới đây.
 
-## W-01. Bản Agent standalone (44 MB) chưa phát hành
-- Vượt giới hạn 25 MiB/file của Cloudflare static assets nên chưa được deploy.
-- **Quyết định (Owner):** phát hành qua **GitHub Releases** (miễn phí, tối đa 2 GB/file). Repo hoặc release phải public để người dùng tải.
-- Việc cần làm: tạo GitHub repo, upload zip standalone lên Release, chạy `STANDALONE_URL=<url> bash scripts/publish-agent.sh`, redeploy web.
-- Hiện web chỉ phục vụ bản lite (cần .NET 10 Desktop Runtime).
+## W-01. Bản Agent standalone (44 MB) — ĐÃ XỬ LÝ (2026-12-05)
+- Vượt giới hạn 25 MiB/file của Cloudflare nên không host trên Worker.
+- **Quyết định (Owner):** phát hành qua **GitHub Releases**.
+- Đã xong: repo public https://github.com/phu-cd/my-workstation, Release [v0.1.0](https://github.com/phu-cd/my-workstation/releases/tag/v0.1.0), trang `/download/` trỏ tới asset standalone.
+- Web vẫn phục vụ bản lite (cần .NET 10 Desktop Runtime) trên Cloudflare.
 
 ## W-02. Chưa ký số (code signing) — TẠM BỎ QUA
 - **Quyết định (Owner):** tạm bỏ qua ở M1.
@@ -42,5 +42,6 @@ Cập nhật: 2026-12-03. Các milestone sau phải xử lý hoặc xác nhận 
 - Trang sửa Profile là `/profiles/edit/?id=…` thay vì `/profiles/[id]` (static export không tạo trước được trang cho profile chỉ có trong trình duyệt).
 - Easy Setup chỉ hiển thị nhãn "Milestone 2".
 
-## W-10. Repo chưa có remote
-- Code mới commit cục bộ, chưa đẩy lên GitHub; CI (`.github/workflows/ci.yml`) chưa chạy thật.
+## W-10. Repo chưa có remote — ĐÃ XỬ LÝ (2026-12-05)
+- Remote: https://github.com/phu-cd/my-workstation (public, nhánh `master`).
+- CI (`.github/workflows/ci.yml`) chạy trên push/PR; kiểm tra tab Actions sau khi đẩy code.

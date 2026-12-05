@@ -30,8 +30,8 @@ bash scripts/publish-agent.sh    # Agent zips → artifacts/agent, lite zip → 
 bash scripts/publish-agent.sh && pnpm build:web
 cd apps/web && npx wrangler login && npx wrangler deploy     # config: apps/web/wrangler.jsonc
 ```
-The self-contained Agent zip (~44 MB) exceeds Cloudflare's 25 MiB per-file limit; host it on GitHub Releases or R2
-and re-run `STANDALONE_URL=https://… bash scripts/publish-agent.sh` so the download page links to it.
+The self-contained Agent zip (~44 MB) exceeds Cloudflare's 25 MiB per-file limit and is published on
+[GitHub Release v0.1.0](https://github.com/phu-cd/my-workstation/releases/tag/v0.1.0).
 
 ## Agent CLI (Windows)
 ```
@@ -42,11 +42,11 @@ mw-agent resume --yes
 ```
 
 ## Live deployment
-https://my-workstation.phuc97222.workers.dev — Worker `my-workstation` (static assets) on the owner's Cloudflare account, deployed 2026-12-03
-through the Cloudflare MCP connector (assets-upload-session → assets/upload → script PUT with `assets.jwt` + `_headers` config → workers.dev enabled),
-without API tokens. Only the lite Agent zip (0.3 MB) is served; the 44 MB standalone zip is not deployed.
-Normal redeploy with your own login: `cd apps/web && npx wrangler deploy`.
-`scripts/cf-assets-manifest.mjs` is the helper used to hash assets (BLAKE3 of base64+ext, first 32 hex) for the connector-based upload.
+- Website: https://my-workstation.phuc97222.workers.dev — Worker `my-workstation` (static assets) on the owner's Cloudflare account.
+- Source: https://github.com/phu-cd/my-workstation (public, branch `master`).
+- Agent standalone (~44 MB): [Release v0.1.0](https://github.com/phu-cd/my-workstation/releases/tag/v0.1.0). The lite zip (0.3 MB) is also served from `/downloads/` on the Worker.
+- Redeploy with your own login: `STANDALONE_URL=https://github.com/phu-cd/my-workstation/releases/download/v0.1.0/MyWorkstation-Agent-0.1.0-win-x64-standalone.zip bash scripts/publish-agent.sh && pnpm build:web && cd apps/web && npx wrangler deploy`.
+- Connector-based upload helper: `scripts/cf-assets-manifest.mjs` (BLAKE3 of base64+ext, first 32 hex).
 
 ## Cảnh báo tồn đọng
 Xem [docs/WARNINGS.md](docs/WARNINGS.md).

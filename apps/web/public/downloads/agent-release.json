@@ -1,11 +1,11 @@
 {
   "version": "0.1.0",
-  "builtAt": "2026-12-03T05:04:04Z",
+  "builtAt": "2026-12-05T02:55:57Z",
   "variants": [
     {
       "fileName": "MyWorkstation-Agent-0.1.0-win-x64-lite.zip",
-      "sizeBytes": 301322,
-      "sha256": "2f9929832f466b3b49372484945478befa437422cc72f2df4b8b212ec6127c63",
+      "sizeBytes": 301329,
+      "sha256": "32db505795e0ebda29775e0d75fedfcc804288e244c825f903ab316a086f5d14",
       "id": "lite",
       "runtime": ".NET 10 Desktop Runtime x64 (framework-dependent)",
       "url": "/downloads/MyWorkstation-Agent-0.1.0-win-x64-lite.zip",
@@ -13,11 +13,11 @@
     },
     {
       "fileName": "MyWorkstation-Agent-0.1.0-win-x64-standalone.zip",
-      "sizeBytes": 46091471,
-      "sha256": "d4050d9dc69dfc293930694fe3c5a2697f751e9c9a468b1ef16797923f03882f",
+      "sizeBytes": 46091475,
+      "sha256": "c396e977c33d1a2b6da4c5254d5cbb8c8119002e30b2cd517cc9cd6a0a383a0c",
       "id": "standalone",
       "runtime": "self-contained (kh\u00f4ng c\u1ea7n c\u00e0i .NET)",
-      "url": null,
+      "url": "https://github.com/phu-cd/my-workstation/releases/download/v0.1.0/MyWorkstation-Agent-0.1.0-win-x64-standalone.zip",
       "fitsCloudflareStaticAssets": false
     }
   ]
