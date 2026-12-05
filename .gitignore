@@ -8,3 +8,7 @@ obj/
 TestResults/
 .DS_Store
 reports/
+
+.env
+.env.*
+!.env.example
