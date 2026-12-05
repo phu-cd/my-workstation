@@ -48,3 +48,14 @@ Not release-ready until M1-A15 / I02 / I03 / I04 are run on clean Windows 10 and
 9. **Catalog metadata.** WinGet IDs were checked against winget-pkgs. Scope and elevation were checked for the 8 supported apps. Licence names and notes were written from general knowledge and must be verified per §15 before release.
 10. **Easy Setup** is in the §8.2 pages but belongs to M2. `/setup` shows it as "Milestone 2" (a label, not a fake button).
 11. **Duplicate JSON keys.** The Agent rejects them; the browser's `JSON.parse` keeps the last value. The web never produces such files.
+
+## Cập nhật v0.2.0 — bước chuẩn bị WinGet (2026-12-05, Linux)
+| Bộ kiểm thử | Lệnh | Kết quả |
+|---|---|---|
+| Schema | `pnpm test:schema` | 23/23 pass |
+| Web unit | `pnpm test:web` | 23/23 pass |
+| Agent core | `pnpm test:agent` | **182/182 pass** (82 cũ + 100 mới: planner, release parser, chữ ký Microsoft, zip an toàn, HRESULT, tham số CLI, locator, `PrereqRunner` với môi trường giả, ghi log/JSON) |
+| E2E Playwright | `pnpm e2e:web` | 6/6 pass (kiểm tra thêm nút tải standalone trỏ GitHub Release) |
+
+Kiểm chứng thật trên Linux (không cần Windows): đọc API `releases/latest` của microsoft/winget-cli bằng `WinGetRelease.Parse`; tải `Dependencies.zip` bằng `PrereqEnvironment.DownloadAsync`, SHA-256 khớp `digest`; `ZipSafety` giải nén x64/arm64 (VCLibs ×2, WindowsAppRuntime 1.8); `msixbundle` SHA-256 khớp `digest` và chữ ký trong gói là `CN=Microsoft Corporation, O=Microsoft Corporation`.
+**Chưa kiểm chứng:** GUI, PowerShell/Appx, `Get-AuthenticodeSignature` trên `.msixbundle`, cài thật trên Windows (xem W-11).

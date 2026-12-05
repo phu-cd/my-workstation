@@ -8,6 +8,7 @@ using MyWorkstation.Agent.Infrastructure;
 //   mw-agent validate <profile.json>
 //   mw-agent plan     <profile.json>
 //   mw-agent run      <profile.json> --yes [--accept-package-agreements]   (Windows only)
+//   mw-agent prereqs  [--check] [--quiet] [--no-fallback]                  (Windows only; prepares WinGet)
 //   mw-agent resume   --yes                                                 (Windows only)
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 if (args.Length == 0 || args[0] is "-h" or "--help") { Usage(); return 2; }
@@ -16,6 +17,12 @@ var yes = args.Contains("--yes");
 var accept = args.Contains("--accept-package-agreements");
 var path = args.Skip(1).FirstOrDefault(a => !a.StartsWith("--"));
 
+if (cmd == "prereqs")
+{
+    // mw-agent prereqs [--check] [--quiet] [--no-fallback]  → same engine as MyWorkstation.Agent.exe --check / --install-prereqs
+    var flags = args.Skip(1).Where(a => a != "--check").Prepend(args.Contains("--check") ? "--check" : "--install-prereqs");
+    return await PrereqCli.RunAsync(MyWorkstation.Agent.Core.Prerequisites.AgentArgs.Parse(flags), Console.Out, CancellationToken.None);
+}
 if (cmd == "resume") return await Resume();
 if (path is null) { Usage(); return 2; }
 
@@ -79,4 +86,5 @@ static void Usage() => Console.Error.WriteLine("""
     mw-agent plan <profile.json>
     mw-agent run <profile.json> --yes [--accept-package-agreements]
     mw-agent resume --yes
+    mw-agent prereqs [--check] [--quiet] [--no-fallback]
     """);

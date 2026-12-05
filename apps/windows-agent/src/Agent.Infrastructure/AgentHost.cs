@@ -21,13 +21,18 @@ public sealed class AgentHost
     public TaskManager Tasks { get; }
     public InstallationPlanner Planner { get; }
 
+    private string _wingetExe = "winget";
+    /// <summary>Executable used for winget. After the prerequisite phase this is the verified full path.</summary>
+    public string WinGetExe => _wingetExe;
+    public void UseWinGet(string? path) { if (!string.IsNullOrWhiteSpace(path)) _wingetExe = path; }
+
     public AgentHost(string? dataRoot = null, IProcessRunner? runner = null)
     {
         DataRoot = dataRoot ?? DefaultDataRoot();
         Catalog = CatalogResolver.LoadEmbedded();
         Runner = runner ?? new ProcessRunner();
-        Adapters = new AdapterRegistry([new WinGetAdapter(Runner)]);
-        Inspector = new SystemInspector(Runner);
+        Adapters = new AdapterRegistry([new WinGetAdapter(Runner, () => _wingetExe)]);
+        Inspector = new SystemInspector(Runner, () => _wingetExe);
         Store = new FileRunStateStore(DataRoot);
         Tasks = new TaskManager(Store, new SystemClock());
         Planner = new InstallationPlanner(Catalog, Adapters);

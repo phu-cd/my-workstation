@@ -7,8 +7,10 @@ using MyWorkstation.Agent.Core.Abstractions;
 namespace MyWorkstation.Agent.Infrastructure;
 
 /// <summary>Reads OS, architecture, elevation, free disk, WinGet and network status. Read-only; changes nothing.</summary>
-public sealed class SystemInspector(IProcessRunner runner, string wingetExe = "winget") : ISystemInspector
+public sealed class SystemInspector(IProcessRunner runner, Func<string> wingetExeProvider) : ISystemInspector
 {
+    public SystemInspector(IProcessRunner runner, string wingetExe = "winget") : this(runner, () => wingetExe) { }
+    private string wingetExe => wingetExeProvider();
     public async Task<SystemInfo> InspectAsync(CancellationToken ct)
     {
         var isWin = OperatingSystem.IsWindows();

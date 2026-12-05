@@ -118,6 +118,11 @@ test('empty profile can be created and exported', async ({ page }) => {
 test('download page serves the Agent zip and guide', async ({ page, request }) => {
   await page.goto('/download/');
   await expect(page.getByRole('heading', { name: 'Hướng dẫn' })).toBeVisible();
+  // Standalone (one exe, no .NET needed) is the recommended download and is hosted on GitHub Releases.
+  const standalone = page.getByTestId('agent-download-standalone');
+  await expect(standalone).toBeVisible();
+  expect(await standalone.getAttribute('href')).toMatch(/^https:\/\/github\.com\/phu-cd\/my-workstation\/releases\/download\/v[\d.]+\/MyWorkstation-Agent-[\d.]+-win-x64-standalone\.zip$/);
+  await expect(page.getByText('tự kiểm tra và cài WinGet')).toBeVisible();
   const link = page.getByTestId('agent-download-lite');
   await expect(link).toBeVisible();
   const href = await link.getAttribute('href');

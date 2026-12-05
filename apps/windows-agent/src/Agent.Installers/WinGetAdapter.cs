@@ -9,8 +9,10 @@ namespace MyWorkstation.Agent.Installers;
 /// argument template + the catalog packageId (validated against a strict regex). Nothing from the Profile
 /// is ever passed to the process. No shell is involved (IProcessRunner uses ArgumentList).
 /// </summary>
-public sealed class WinGetAdapter(IProcessRunner runner, string wingetExe = "winget") : IInstallerAdapter
+public sealed class WinGetAdapter(IProcessRunner runner, Func<string> wingetExeProvider) : IInstallerAdapter
 {
+    public WinGetAdapter(IProcessRunner runner, string wingetExe = "winget") : this(runner, () => wingetExe) { }
+    private string wingetExe => wingetExeProvider();
     public string Method => "winget";
     public static readonly TimeSpan DetectTimeout = TimeSpan.FromMinutes(2);
 

@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using MyWorkstation.Agent.Core.Engine;
 using MyWorkstation.Agent.Core.Planning;
+using MyWorkstation.Agent.Core.Prerequisites;
 using MyWorkstation.Agent.Core.Profiles;
 using MyWorkstation.Agent.Core.Reporting;
 using MyWorkstation.Agent.Core.Tasks;
@@ -22,6 +23,13 @@ public sealed class MainForm : Form
     private InstallationEngine? _engine;
     private FileRunLogger? _logger;
     private bool _running;
+    private bool _prereqReady;
+    private bool _prereqBusy;
+    private bool _startupDone;
+    private PrereqService? _prereq;
+    private PrereqResult? _prereqResult;
+    private CancellationTokenSource? _prereqCts;
+    private readonly string? _initialProfile;
 
     private readonly Button _btnOpen = new() { Text = "Mở Profile…", AutoSize = true };
     private readonly Button _btnResume = new() { Text = "Tiếp tục lần cài dở dang", AutoSize = true, Visible = false };
@@ -39,8 +47,18 @@ public sealed class MainForm : Form
     private readonly Button _btnLogs = new() { Text = "Mở thư mục log", AutoSize = true };
     private readonly TextBox _txtLog = new() { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Both, WordWrap = false, Dock = DockStyle.Fill, Font = new Font(FontFamily.GenericMonospace, 8.5f) };
 
+    private readonly Label _lblPrereq = new() { AutoSize = true, MaximumSize = new Size(960, 0), Padding = new Padding(0, 4, 0, 4), Font = new Font("Segoe UI", 10f, FontStyle.Bold), Text = "Bước 1/2 — Chuẩn bị WinGet: đang kiểm tra…" };
+    private readonly ProgressBar _prereqBar = new() { Width = 300, Height = 18, Style = ProgressBarStyle.Marquee };
+    private readonly Label _lblPrereqDetail = new() { AutoSize = true, MaximumSize = new Size(960, 0), Padding = new Padding(0, 2, 0, 2) };
+    private readonly Button _btnPrereqInstall = new() { Text = "Cài WinGet", AutoSize = true, Visible = false };
+    private readonly Button _btnPrereqRetry = new() { Text = "Thử lại", AutoSize = true, Visible = false };
+    private readonly Button _btnPrereqElevate = new() { Text = "Chạy lại với quyền quản trị", AutoSize = true, Visible = false };
+    private readonly Button _btnPrereqCancel = new() { Text = "Hủy", AutoSize = true, Visible = false };
+    private readonly Button _btnPrereqLog = new() { Text = "Mở nhật ký", AutoSize = true, Visible = false };
+
     public MainForm(string? initialProfile)
     {
+        _initialProfile = initialProfile;
         Text = $"My Workstation Agent {typeof(MainForm).Assembly.GetName().Version?.ToString(3)} — catalog {_host.Catalog.CatalogVersion}";
         MinimumSize = new Size(900, 640);
         Size = new Size(1040, 760);
@@ -59,19 +77,23 @@ public sealed class MainForm : Form
         confirm.Controls.AddRange([_chkAgree, _lblAdmin, Flow(_btnInstall, _btnCancel)]);
         var prog = Flow(_progress, _lblProgress, _btnStop, _btnRetry, _btnLogs);
 
-        var layout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 6, Padding = new Padding(8) };
+        var layout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 7, Padding = new Padding(8) };
+        layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 110));
         layout.RowStyles.Add(new RowStyle(SizeType.Percent, 60));
         layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         layout.RowStyles.Add(new RowStyle(SizeType.Percent, 40));
-        layout.Controls.Add(top, 0, 0);
-        layout.Controls.Add(_txtStatus, 0, 1);
-        layout.Controls.Add(_list, 0, 2);
-        layout.Controls.Add(confirm, 0, 3);
-        layout.Controls.Add(prog, 0, 4);
-        layout.Controls.Add(_txtLog, 0, 5);
+        var prereq = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, AutoSize = true, WrapContents = false, BorderStyle = BorderStyle.FixedSingle, Padding = new Padding(6) };
+        prereq.Controls.AddRange([_lblPrereq, _prereqBar, _lblPrereqDetail, Flow(_btnPrereqInstall, _btnPrereqRetry, _btnPrereqElevate, _btnPrereqCancel, _btnPrereqLog)]);
+        layout.Controls.Add(prereq, 0, 0);
+        layout.Controls.Add(top, 0, 1);
+        layout.Controls.Add(_txtStatus, 0, 2);
+        layout.Controls.Add(_list, 0, 3);
+        layout.Controls.Add(confirm, 0, 4);
+        layout.Controls.Add(prog, 0, 5);
+        layout.Controls.Add(_txtLog, 0, 6);
         Controls.Add(layout);
 
         _btnOpen.Click += async (_, _) => await OpenProfileDialog();
@@ -82,12 +104,119 @@ public sealed class MainForm : Form
         _btnStop.Click += (_, _) => { _engine?.RequestStop(); _btnStop.Enabled = false; AppendLog("Sẽ dừng sau khi ứng dụng hiện tại cài xong…"); };
         _btnRetry.Click += async (_, _) => await RetryAsync();
         _btnLogs.Click += (_, _) => OpenFolder(_run is null ? _host.DataRoot : _host.Store.RunDirectory(_run.RunId));
+        _btnPrereqInstall.Click += async (_, _) => await RunPrereqAsync(checkOnly: false, confirmed: false);
+        _btnPrereqRetry.Click += async (_, _) => await RunPrereqAsync(checkOnly: false, confirmed: true);
+        _btnPrereqCancel.Click += (_, _) => { _prereqCts?.Cancel(); _btnPrereqCancel.Enabled = false; };
+        _btnPrereqLog.Click += (_, _) => OpenFolder(_prereq?.SetupDir ?? Path.Combine(_host.DataRoot, "setup"));
+        _btnPrereqElevate.Click += (_, _) => RelaunchAsAdmin();
         FormClosing += OnClosing;
-        Shown += async (_, _) =>
+        UpdateButtons();
+        // Step 1: prerequisite phase (WinGet). Only after it succeeds is the normal flow unlocked.
+        Shown += async (_, _) => await RunPrereqAsync(checkOnly: true, confirmed: false);
+    }
+
+    // ───────────────────────── Prerequisite phase (WinGet) ─────────────────────────
+
+    private async Task RunPrereqAsync(bool checkOnly, bool confirmed)
+    {
+        if (_prereqBusy || _prereqReady) return;
+        _prereqBusy = true;
+        SetPrereqUi("Bước 1/2 — Chuẩn bị WinGet", checkOnly ? "Đang kiểm tra máy và WinGet…" : "Đang chuẩn bị…", busy: true, canCancel: !checkOnly);
+        _prereqCts = new CancellationTokenSource();
+        try
         {
-            CheckUnfinished();
-            if (initialProfile is not null) await LoadProfileAsync(initialProfile);
+            _prereq = new PrereqService();
+            _prereq.Log.Line += l => { if (!IsDisposed && IsHandleCreated) BeginInvoke(() => AppendLog(l)); };
+            var progress = new Progress<PrereqProgress>(p => OnPrereqProgress(p));
+            var result = await Task.Run(() => _prereq.RunAsync(new PrereqOptions(checkOnly, AllowFallback: true), progress, _prereqCts.Token));
+
+            if (result.Status == PrereqStatus.NeedsInstall)
+            {
+                if (!confirmed)
+                {
+                    var ask = MessageBox.Show(this,
+                        $"Máy chưa có WinGet (App Installer) — Agent cần nó để cài ứng dụng.\n\nAgent sẽ tải App Installer và thư viện đi kèm (khoảng {PrereqPlanner.ApproxDownloadMb} MB) từ GitHub chính thức của Microsoft, kiểm tra chữ ký số Microsoft rồi cài cho tài khoản Windows hiện tại.\n\nTiếp tục?",
+                        "My Workstation Agent — Chuẩn bị WinGet", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (ask != DialogResult.Yes) { ShowPrereqOutcome(result); return; }
+                }
+                SetPrereqUi("Bước 1/2 — Chuẩn bị WinGet", "Đang cài WinGet…", busy: true, canCancel: true);
+                result = await Task.Run(() => _prereq.RunAsync(new PrereqOptions(false, true), progress, _prereqCts.Token));
+            }
+            ShowPrereqOutcome(result);
+        }
+        catch (Exception ex)
+        {
+            ShowPrereqOutcome(new PrereqResult(PrereqStatus.Failed, $"Lỗi không mong muốn: {ex.Message}", [], FailureCode: "unexpected", Retryable: true));
+        }
+        finally { _prereqBusy = false; _prereqCts?.Dispose(); _prereqCts = null; UpdateButtons(); }
+    }
+
+    private void OnPrereqProgress(PrereqProgress p)
+    {
+        _lblPrereqDetail.Text = $"{p.Stage}: {p.Detail}";
+        if (p.Fraction is { } f) { _prereqBar.Style = ProgressBarStyle.Continuous; _prereqBar.Value = Math.Clamp((int)(f * 100), 0, 100); }
+        else _prereqBar.Style = ProgressBarStyle.Marquee;
+    }
+
+    private void SetPrereqUi(string title, string detail, bool busy, bool canCancel)
+    {
+        _lblPrereq.Text = title;
+        _lblPrereq.ForeColor = SystemColors.ControlText;
+        _lblPrereqDetail.Text = detail;
+        _prereqBar.Visible = busy;
+        _prereqBar.Style = ProgressBarStyle.Marquee;
+        _btnPrereqInstall.Visible = _btnPrereqRetry.Visible = _btnPrereqElevate.Visible = false;
+        _btnPrereqCancel.Visible = canCancel; _btnPrereqCancel.Enabled = canCancel;
+        _btnPrereqLog.Visible = _prereq is not null;
+    }
+
+    private void ShowPrereqOutcome(PrereqResult r)
+    {
+        _prereqResult = r;
+        _prereqBar.Visible = false;
+        _btnPrereqCancel.Visible = false;
+        _btnPrereqLog.Visible = true;
+        _btnPrereqInstall.Visible = _btnPrereqRetry.Visible = _btnPrereqElevate.Visible = false;
+        if (r.IsSuccess)
+        {
+            _prereqReady = true;
+            _host.UseWinGet(r.WinGetPath);
+            _lblPrereq.ForeColor = Color.DarkGreen;
+            _lblPrereq.Text = $"✔ Bước 1/2 — WinGet sẵn sàng ({r.WinGetVersion}). Có thể chọn Profile và cài ứng dụng.";
+            _lblPrereqDetail.Text = r.Status == PrereqStatus.Installed ? "Vừa cài xong App Installer/WinGet." : "";
+            if (!_startupDone)
+            {
+                _startupDone = true;
+                CheckUnfinished();
+                if (_initialProfile is not null) _ = LoadProfileAsync(_initialProfile);
+            }
+            return;
+        }
+        _lblPrereq.ForeColor = r.Status == PrereqStatus.Cancelled ? Color.DarkGoldenrod : Color.Firebrick;
+        _lblPrereq.Text = r.Status switch
+        {
+            PrereqStatus.NeedsInstall => "⊖ Bước 1/2 — Máy chưa có WinGet",
+            PrereqStatus.Blocked => "⛔ Bước 1/2 — Không thể chuẩn bị WinGet trên máy này",
+            PrereqStatus.Cancelled => "Bước 1/2 — Đã hủy",
+            _ => "✖ Bước 1/2 — Cài WinGet chưa thành công",
         };
+        _lblPrereqDetail.Text = r.Message + (r.Status == PrereqStatus.Blocked ? "" : "\nCác nút cài ứng dụng sẽ mở khi WinGet sẵn sàng.");
+        _btnPrereqInstall.Visible = r.Status == PrereqStatus.NeedsInstall;
+        _btnPrereqRetry.Visible = r.Status is PrereqStatus.Failed or PrereqStatus.Cancelled or PrereqStatus.Blocked;
+        _btnPrereqRetry.Text = r.Status == PrereqStatus.Blocked ? "Kiểm tra lại" : "Thử lại";
+        _btnPrereqElevate.Visible = r.NeedsElevation;
+    }
+
+    private void RelaunchAsAdmin()
+    {
+        try
+        {
+            var exe = Environment.ProcessPath;
+            if (exe is null) return;
+            Process.Start(new ProcessStartInfo { FileName = exe, UseShellExecute = true, Verb = "runas" });
+            Close();
+        }
+        catch (System.ComponentModel.Win32Exception) { /* user declined UAC */ }
     }
 
     private static FlowLayoutPanel Flow(params Control[] cs)
@@ -253,19 +382,20 @@ public sealed class MainForm : Form
 
     private void UpdateButtons()
     {
-        var canInstall = !_running && _plan is { IsBlocked: false } && _plan.ToInstall.Any() && _run is null;
+        var canInstall = _prereqReady && !_running && _plan is { IsBlocked: false } && _plan.ToInstall.Any() && _run is null;
         _chkAgree.Enabled = canInstall;
         _btnInstall.Enabled = canInstall && _chkAgree.Checked;
         _btnInstall.Text = _plan is null ? "Cài đặt" : $"Cài đặt {_plan.ToInstall.Count()} ứng dụng";
         _btnCancel.Enabled = canInstall;
-        _btnOpen.Enabled = !_running;
-        _btnResume.Enabled = !_running;
+        _btnOpen.Enabled = _prereqReady && !_running;
+        _btnResume.Enabled = _prereqReady && !_running;
         _btnStop.Enabled = _running;
         _btnRetry.Enabled = !_running && _run is not null && _run.Tasks.Any(_host.Tasks.CanRetry);
     }
 
     private void OnClosing(object? sender, FormClosingEventArgs e)
     {
+        _prereqCts?.Cancel();
         if (!_running) return;
         var r = MessageBox.Show(this, "Đang cài đặt. Đóng Agent bây giờ? Trạng thái đã được lưu — lần mở sau bạn có thể tiếp tục.", "My Workstation Agent", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
         if (r == DialogResult.No) { e.Cancel = true; return; }

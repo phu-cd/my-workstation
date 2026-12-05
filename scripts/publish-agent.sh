@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
 # Builds the Windows Agent (win-x64) in two flavours and stages the web download.
-#   lite       : framework-dependent single exe (~0.5 MB) — needs .NET 10 Desktop Runtime x64. Served from the website.
-#   standalone : self-contained single exe (~50 MB) — no runtime needed. Too big for Cloudflare static assets
-#                (25 MiB/file limit) → publish to GitHub Releases / R2 and set STANDALONE_URL.
+#   standalone : RECOMMENDED. self-contained single exe (~44 MB zip) — no runtime needed. Too big for Cloudflare static
+#                assets (25 MiB/file limit) → published on GitHub Releases (STANDALONE_URL, defaults to that release asset).
+#   lite       : framework-dependent single exe (~0.3 MB) — needs .NET 10 Desktop Runtime x64. Served from the website.
+# Both contain the prerequisite phase (WinGet check/install) inside the one Agent exe.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-0.2.0}"
+STANDALONE_URL="${STANDALONE_URL-https://github.com/phu-cd/my-workstation/releases/download/v${VERSION}/MyWorkstation-Agent-${VERSION}-win-x64-standalone.zip}"
 OUT="$ROOT/artifacts/agent"
 PROJ="$ROOT/apps/windows-agent/src/Agent.App/Agent.App.csproj"
 CLI="$ROOT/apps/windows-agent/src/Agent.Cli/Agent.Cli.csproj"
@@ -21,7 +23,7 @@ for flavour in lite standalone; do
   cp "$ROOT/docs/AGENT_README.txt" "$OUT/$flavour/README.txt"
 done
 
-python3 - "$OUT" "$VERSION" "$WEB_DL" "${STANDALONE_URL:-}" <<'PY'
+python3 - "$OUT" "$VERSION" "$WEB_DL" "$STANDALONE_URL" <<'PY'
 import hashlib, json, os, sys, zipfile, datetime, shutil
 out, version, web_dl, standalone_url = sys.argv[1:5]
 def mkzip(flavour):
@@ -38,8 +40,8 @@ built = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S
 manifest = {
   "version": version, "builtAt": built,
   "variants": [
-    {**lite, "id": "lite", "runtime": ".NET 10 Desktop Runtime x64 (framework-dependent)", "url": f"/downloads/{lite['fileName']}"},
-    {**standalone, "id": "standalone", "runtime": "self-contained (không cần cài .NET)", "url": standalone_url or None},
+    {**standalone, "id": "standalone", "recommended": True, "runtime": "self-contained (không cần cài .NET)", "url": standalone_url or None},
+    {**lite, "id": "lite", "recommended": False, "runtime": ".NET 10 Desktop Runtime x64 (framework-dependent)", "url": f"/downloads/{lite['fileName']}"},
   ],
 }
 LIMIT = 25 * 1024 * 1024

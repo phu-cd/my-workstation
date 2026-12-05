@@ -1,6 +1,6 @@
 # WARNINGS — Các điểm còn vướng sau Milestone 1
 
-Cập nhật: 2026-12-05. Các milestone sau phải xử lý hoặc xác nhận lại từng mục dưới đây.
+Cập nhật: 2026-12-05 (v0.2.0). Các milestone sau phải xử lý hoặc xác nhận lại từng mục dưới đây.
 
 ## W-01. Bản Agent standalone (44 MB) — ĐÃ XỬ LÝ (2026-12-05)
 - Vượt giới hạn 25 MiB/file của Cloudflare nên không host trên Worker.
@@ -13,10 +13,11 @@ Cập nhật: 2026-12-05. Các milestone sau phải xử lý hoặc xác nhận 
 - Hệ quả: Windows SmartScreen hiện cảnh báo "Unknown publisher"; cần hướng dẫn người dùng bấm "More info → Run anyway".
 - Phương án sau: Azure Trusted Signing (~10 USD/tháng) hoặc chứng chỉ OV/EV.
 
-## W-03. Máy không có WinGet — CHẤP NHẬN
-- **Quyết định (Owner):** chấp nhận giới hạn, không tự cài WinGet.
-- Windows 10 cũ, LTSC, máy công ty bị khoá thường không có WinGet. Agent phát hiện và chặn kèm thông báo.
-- Có thể xem lại ở milestone sau (hướng dẫn cài App Installer, hoặc adapter khác).
+## W-03. Máy không có WinGet — ĐÃ XỬ LÝ trong v0.2.0 (chưa kiểm thử trên Windows thật)
+- Báo cáo thực tế (Windows 10 19045, không WinGet): Agent v0.1.0 chỉ báo "Không tìm thấy WinGet", không cài được gì.
+- **Quyết định (Owner):** lồng bộ cài hỗ trợ vào bộ cài chuẩn. Agent giờ có **bước 1/2 "Chuẩn bị WinGet"** ngay trong `MyWorkstation.Agent.exe`
+  (một tệp duy nhất), chạy khi mở; xong mới mở khóa bước chọn Profile/cài ứng dụng. Chi tiết: [PREREQUISITES.md](PREREQUISITES.md).
+- Còn lại / giới hạn: xem W-11.
 
 ## W-04. Thông tin giấy phép trong Catalog cần kiểm lại
 - **Quyết định (Owner):** OK, kiểm lại trước khi phát hành.
@@ -45,3 +46,15 @@ Cập nhật: 2026-12-05. Các milestone sau phải xử lý hoặc xác nhận 
 ## W-10. Repo chưa có remote — ĐÃ XỬ LÝ (2026-12-05)
 - Remote: https://github.com/phu-cd/my-workstation (public, nhánh `master`).
 - CI (`.github/workflows/ci.yml`) chạy trên push/PR; kiểm tra tab Actions sau khi đẩy code.
+
+## W-11. Bước chuẩn bị WinGet — những gì CHƯA được kiểm chứng
+- **Chưa chạy trên Windows thật** (hộp phát triển là Linux): phần GUI, `Add-AppxPackage`, `Get-AuthenticodeSignature`, đăng ký alias `winget` và làm mới PATH chỉ được viết theo tài liệu. Logic quyết định/tải/băm/giải nén/xác thực chữ ký giả lập đã có unit test (xem M1_TEST_REPORT).
+- Đã kiểm chứng trên Linux: API GitHub trả đúng tài nguyên, digest SHA-256 của `msixbundle` và `Dependencies.zip` khớp, chữ ký trong gói là `CN=Microsoft Corporation, O=Microsoft Corporation`.
+- **Giả định cần xác nhận trên Windows:** `Get-AuthenticodeSignature` đọc được chữ ký của `.msixbundle` (Windows 10 1809+ có SIP cho gói AppX). Nếu không đọc được, Agent **dừng** (không bỏ qua kiểm tra) và báo lỗi chữ ký.
+- Phải tải ~320 MB (bundle ~207 MB + thư viện ~93 MB); cần Internet tới github.com và ~1 GB trống ở ổ tạm.
+- Windows LTSC/Server/IoT: chỉ thử, không đảm bảo. Windows < 10 1809, thiếu dịch vụ AppX, chính sách chặn sideload: bị chặn với thông báo rõ lý do.
+- Cài WinGet cho **tài khoản hiện tại** (per-user); không cần quyền quản trị, trừ khi Windows từ chối (0x80070005) → nút "Chạy lại với quyền quản trị".
+- Phương án dự phòng dùng module PowerShell `Microsoft.WinGet.Client` từ PowerShell Gallery (cần NuGet provider); tắt bằng `--no-fallback`.
+- Mã HRESULT của `Add-AppxPackage` mới phân loại 10 mã phổ biến; mã khác hiện nguyên văn thông báo của Windows.
+- Agent vẫn **chưa ký số** (W-02): SmartScreen có thể cảnh báo khi mở.
+- GitHub Actions (`ci.yml`) chưa chạy được vì lỗi phía tài khoản/runner của GitHub (job thất bại ngay lập tức, không có runner). Cần kiểm tra Billing/Actions trong cài đặt tài khoản; kiểm thử hiện chạy cục bộ.

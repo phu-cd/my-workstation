@@ -7,7 +7,11 @@ namespace MyWorkstation.Agent.Infrastructure;
 /// <summary>Starts a process WITHOUT a shell, with an explicit argument list, a timeout and output capture.</summary>
 public sealed class ProcessRunner : IProcessRunner
 {
-    public async Task<ProcessResult> RunAsync(string fileName, IReadOnlyList<string> arguments, TimeSpan timeout, CancellationToken ct)
+    public Task<ProcessResult> RunAsync(string fileName, IReadOnlyList<string> arguments, TimeSpan timeout, CancellationToken ct) =>
+        RunWithEnvAsync(fileName, arguments, timeout, ct, null);
+
+    /// <summary>Same as RunAsync, plus extra environment variables for the child (used to hand paths to fixed PowerShell scripts without string-building them into code).</summary>
+    public async Task<ProcessResult> RunWithEnvAsync(string fileName, IReadOnlyList<string> arguments, TimeSpan timeout, CancellationToken ct, IReadOnlyDictionary<string, string>? environment)
     {
         var psi = new ProcessStartInfo
         {
@@ -20,6 +24,7 @@ public sealed class ProcessRunner : IProcessRunner
             StandardErrorEncoding = Encoding.UTF8,
         };
         foreach (var a in arguments) psi.ArgumentList.Add(a);
+        if (environment is not null) foreach (var (k, v) in environment) psi.Environment[k] = v;
 
         using var p = new Process { StartInfo = psi };
         var stdout = new StringBuilder();

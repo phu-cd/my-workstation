@@ -17,7 +17,7 @@ public sealed class InstallationPlanner(CatalogResolver catalog, IAdapterRegistr
         else if (!sys.IsSupportedWindows) checks.Add(new("os.too_old", Severity.Blocker, $"Cần Windows 10 1809 (build {SystemInfo.MinWindows10Build}) trở lên; máy này build {sys.OsBuild}."));
         if (!profile.Architecture.Contains(sys.Architecture))
             checks.Add(new("arch.mismatch", Severity.Blocker, $"Profile dành cho {string.Join("/", profile.Architecture)}, máy này là {sys.Architecture}."));
-        if (!sys.WinGetAvailable) checks.Add(new("winget.missing", Severity.Blocker, "Không tìm thấy WinGet. Cài 'App Installer' từ Microsoft Store rồi mở lại Agent."));
+        if (!sys.WinGetAvailable) checks.Add(new("winget.missing", Severity.Blocker, "Không tìm thấy WinGet. Agent sẽ tự kiểm tra và cài App Installer/WinGet khi mở (bước 'Chuẩn bị WinGet'); hoặc chạy: MyWorkstation.Agent.exe --install-prereqs. Xong bước đó mới cài được ứng dụng."));
         if (!sys.NetworkAvailable) checks.Add(new("network.offline", Severity.Warning, "Không phát hiện kết nối mạng. Việc tải gói sẽ thất bại cho đến khi có mạng."));
         if (sys.FreeDiskBytes < MinFreeDiskBytes) checks.Add(new("disk.low", Severity.Blocker, $"Ổ hệ thống chỉ còn {Gb(sys.FreeDiskBytes)} trống; cần tối thiểu {Gb(MinFreeDiskBytes)}."));
         else if (sys.FreeDiskBytes < WarnFreeDiskBytes) checks.Add(new("disk.warn", Severity.Warning, $"Ổ hệ thống còn {Gb(sys.FreeDiskBytes)} trống; một số ứng dụng lớn có thể không đủ chỗ."));
